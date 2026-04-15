@@ -21,8 +21,8 @@ A lightweight desktop application for analyzing files and detecting potential ma
 ### Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd "File Analyzer"
+git clone <https://github.com/OyanibTech-iii/SysFileAnalyzer.gitl>
+cd "SysFileAnalyzer"
 ```
 
 ### Install Dependencies
